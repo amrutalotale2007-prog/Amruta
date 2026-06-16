@@ -1,0 +1,2 @@
+# Amruta
+simple Scala program
